@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="si">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A/L Agriculture Lessons | කෘෂියෝ</title>
+
+    <meta name="description" content="KRUSHIYO A/L Agriculture Sinhala Medium Lessons, Notes and Learning Resources.">
+
+    <meta name="theme-color" content="#14532d">
+
+    <link rel="stylesheet" href="lessons.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                🌱 KRUSHIYO
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+
+                <a href="index.html">මුල් පිටුව</a>
+                <a href="lessons.html" class="active">පාඩම්</a>
+                <a href="#lesson-list">සියලුම පාඩම්</a>
+                <a href="#about">අපි ගැන</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="lesson-hero">
+
+        <div class="container">
+
+            <span class="hero-label">
+                🌿 A/L AGRICULTURE | SINHALA MEDIUM
+            </span>
+
+            <h1>
+                කෘෂිකර්ම <span>පාඩම් මාලාව</span>
+            </h1>
+
+            <p>
+                ඔබේ උසස් පෙළ කෘෂිකර්ම අධ්‍යයනය
+                සාර්ථක කරගැනීමට අවශ්‍ය සියලුම
+                පාඩම් එකම ස්ථානයකින්.
+            </p>
+
+            <a href="#lesson-list" class="hero-btn">
+                පාඩම් ආරම්භ කරන්න →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- LESSON CONTENT -->
+    <main class="container lesson-main" id="lesson-list">
+
+        <div class="section-heading">
+
+            <span>LEARNING RESOURCES</span>
+
+            <h2>සියලුම පාඩම්</h2>
+
+            <p>
+                ඔබට අවශ්‍ය පාඩම තෝරාගෙන අධ්‍යයනය ආරම්භ කරන්න.
+            </p>
+
+        </div>
+
+
+        <!-- SEARCH -->
+        <div class="search-area">
+
+            <div class="search-box">
+
+                <span>🔍</span>
+
+                <input
+                    type="search"
+                    id="lessonSearch"
+                    placeholder="පාඩමක් සොයන්න..."
+                    aria-label="පාඩමක් සොයන්න"
+                >
+
+                <button id="clearSearch" aria-label="Clear search">
+                    ✕
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- FILTERS -->
+        <div class="filter-area">
+
+            <button class="filter-btn active" data-filter="all">
+                සියල්ල
+            </button>
+
+            <button class="filter-btn" data-filter="foundation">
+                මූලික පාඩම්
+            </button>
+
+            <button class="filter-btn" data-filter="soil">
+                පාංශු විද්‍යාව
+            </button>
+
+            <button class="filter-btn" data-filter="crops">
+                බෝග විද්‍යාව
+            </button>
+
+            <button class="filter-btn" data-filter="technology">
+                කෘෂි තාක්ෂණය
+            </button>
+
+        </div>
+
+
+        <!-- RESULTS COUNT -->
+        <div class="results-header">
+
+            <h3>පාඩම් ලැයිස්තුව</h3>
+
+            <span id="resultsCount">පාඩම් 08</span>
+
+        </div>
+
+
+        <!-- LESSON CARDS -->
+        <div class="lesson-grid" id="lessonGrid">
+
+            <!-- JavaScript will load lesson cards here -->
+
+        </div>
+
+
+        <!-- NO RESULTS -->
+        <div class="no-results" id="noResults" hidden>
+
+            <div>📚</div>
+
+            <h3>පාඩම් හමු නොවීය</h3>
+
+            <p>වෙනත් නමක් භාවිතා කර නැවත සොයන්න.</p>
+
+        </div>
+
+    </main>
+
+
+    <!-- LESSON DETAILS MODAL -->
+    <div class="modal" id="lessonModal" aria-hidden="true">
+
+        <div class="modal-overlay" id="modalOverlay"></div>
+
+        <div class="modal-content" role="dialog"
+            aria-modal="true"
+            aria-labelledby="modalTitle">
+
+            <button class="modal-close" id="modalClose"
+                aria-label="Close">
+                ✕
+            </button>
+
+            <span class="modal-number" id="modalNumber">
+                LESSON 01
+            </span>
+
+            <h2 id="modalTitle">පාඩමේ නම</h2>
+
+            <p id="modalDescription">
+                පාඩමේ විස්තරය මෙහි දිස්වේ.
+            </p>
+
+            <div class="modal-divider"></div>
+
+            <h3>මෙම පාඩම තුළ</h3>
+
+            <ul id="modalTopics"></ul>
+
+            <a href="#" class="modal-pdf-btn" id="modalPdf">
+                📄 PDF සටහන්
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+
+        <div class="container">
+
+            <h2>🌱 KRUSHIYO</h2>
+
+            <p>
+                ශ්‍රී ලංකාවේ A/L Agriculture සිසුන් සඳහා
+                නිර්මාණය කරන අධ්‍යාපනික වේදිකාව.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            © <span id="currentYear">2026</span>
+            KRUSHIYO. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="lessons.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,706 @@
+/* =====================================
+   KRUSHIYO - LESSONS PAGE
+   Premium Green Education Design
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --green: #0b652d;
+    --dark-green: #14532d;
+    --light-green: #dcfce7;
+    --accent: #94ec0f;
+    --white: #ffffff;
+    --background: #f7faf7;
+    --dark: #17251c;
+    --gray: #0c5bca;
+    --border: #e5eee6;
+    --shadow: 0 8px 30px rgba(0,0,0,0.05);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    color: var(--dark);
+    background: var(--white);
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* NAVBAR */
+
+.header {
+    background: rgba(255,255,255,0.97);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(12px);
+}
+
+.navbar {
+    min-height: 78px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-family: 'Inter', sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--green);
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: var(--gray);
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--green);
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: var(--green);
+    color: white;
+    padding: 8px 13px;
+    border-radius: 8px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+
+/* HERO */
+
+.lesson-hero {
+    padding: 100px 0;
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(132,204,22,0.18),
+            transparent 35%
+        ),
+        linear-gradient(135deg,#f0fdf4,#ffffff,#ecfccb);
+}
+
+.hero-label {
+    display: inline-block;
+    background: var(--light-green);
+    color: var(--green);
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
+}
+
+.lesson-hero h1 {
+    font-size: clamp(35px,5vw,55px);
+    font-weight: 800;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.lesson-hero h1 span {
+    color: var(--green);
+}
+
+.lesson-hero p {
+    max-width: 650px;
+    color: var(--gray);
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: var(--green);
+    color: white;
+    padding: 13px 25px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: var(--dark-green);
+    transform: translateY(-3px);
+}
+
+
+/* MAIN CONTENT */
+
+.lesson-main {
+    padding-top: 85px;
+    padding-bottom: 100px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading span {
+    font-family: 'Inter', sans-serif;
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    font-size: 14px;
+    color: var(--gray);
+}
+
+
+/* SEARCH */
+
+.search-area {
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 5px 17px;
+    box-shadow: var(--shadow);
+}
+
+.search-box span {
+    font-size: 20px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 14px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: var(--dark);
+}
+
+.search-box input::placeholder {
+    color: #94a3b8;
+}
+
+#clearSearch {
+    border: none;
+    background: transparent;
+    color: var(--gray);
+    font-size: 17px;
+    cursor: pointer;
+    display: none;
+}
+
+
+/* FILTER BUTTONS */
+
+.filter-area {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    border: 1px solid var(--border);
+    background: white;
+    color: var(--gray);
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.filter-btn:hover {
+    border-color: var(--green);
+    color: var(--green);
+}
+
+.filter-btn.active {
+    background: var(--green);
+    color: white;
+    border-color: var(--green);
+}
+
+
+/* RESULTS HEADER */
+
+.results-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 23px;
+}
+
+.results-header h3 {
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.results-header span {
+    font-size: 12px;
+    color: var(--green);
+    background: var(--light-green);
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+
+/* LESSON CARDS */
+
+.lesson-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.lesson-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    animation: cardAppear 0.4s ease both;
+}
+
+.lesson-card:hover {
+    transform: translateY(-7px);
+    border-color: #9acda6;
+    box-shadow: 0 15px 35px rgba(22,101,52,0.10);
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.lesson-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 14px;
+    background: var(--light-green);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+}
+
+.lesson-number {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--green);
+    background: #f0fdf4;
+    padding: 7px 11px;
+    border-radius: 8px;
+}
+
+.lesson-category {
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.lesson-card h3 {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+.lesson-card p {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 23px;
+    flex-grow: 1;
+}
+
+.card-bottom {
+    border-top: 1px solid var(--border);
+    padding-top: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.lesson-type {
+    font-size: 11px;
+    color: var(--gray);
+}
+
+.lesson-view-btn {
+    background: var(--green);
+    color: white;
+    border: none;
+    padding: 9px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.lesson-view-btn:hover {
+    background: var(--dark-green);
+}
+
+
+/* NO RESULTS */
+
+.no-results {
+    text-align: center;
+    padding: 60px 15px;
+}
+
+.no-results div {
+    font-size: 50px;
+}
+
+.no-results h3 {
+    font-size: 21px;
+    margin: 10px 0;
+}
+
+.no-results p {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+
+/* MODAL */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 2000;
+}
+
+.modal.open {
+    display: flex;
+}
+
+.modal-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(4px);
+}
+
+.modal-content {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    max-height: 85vh;
+    overflow-y: auto;
+    background: white;
+    border-radius: 20px;
+    padding: 35px;
+    z-index: 1;
+    animation: modalAppear 0.3s ease;
+}
+
+@keyframes modalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-close {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background: #f1f5f9;
+    color: var(--dark);
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.modal-number {
+    color: var(--green);
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.modal-content h2 {
+    font-size: 25px;
+    margin: 13px 0;
+    padding-right: 25px;
+}
+
+.modal-content p {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 2;
+}
+
+.modal-divider {
+    border-top: 1px solid var(--border);
+    margin: 25px 0;
+}
+
+.modal-content h3 {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.modal-content ul {
+    padding-left: 23px;
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 2.3;
+    margin-bottom: 25px;
+}
+
+.modal-pdf-btn {
+    display: inline-block;
+    background: var(--green);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.modal-pdf-btn.disabled {
+    background: #e2e8f0;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+
+/* ABOUT & FOOTER */
+
+.about-section {
+    background: #f0fdf4;
+    text-align: center;
+    padding: 55px 0;
+}
+
+.about-section h2 {
+    color: var(--green);
+    font-family: 'Inter', sans-serif;
+    font-size: 28px;
+}
+
+.about-section p {
+    color: var(--gray);
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.footer {
+    background: #102d1b;
+    text-align: center;
+    padding: 25px 0;
+    color: #cbd5c0;
+    font-size: 12px;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .lesson-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .navbar {
+        min-height: 70px;
+        position: relative;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 18px;
+        border-radius: 0 0 12px 12px;
+        box-shadow: var(--shadow);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 8px;
+    }
+
+    .lesson-hero {
+        padding: 70px 0;
+    }
+
+    .lesson-hero h1 {
+        font-size: 34px;
+    }
+
+    .lesson-hero p {
+        font-size: 13px;
+    }
+
+    .lesson-main {
+        padding-top: 60px;
+        padding-bottom: 70px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .filter-area {
+        justify-content: flex-start;
+        gap: 8px;
+        margin-bottom: 35px;
+    }
+
+    .filter-btn {
+        padding: 9px 13px;
+        font-size: 11px;
+    }
+
+    .lesson-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .lesson-card {
+        padding: 22px;
+    }
+
+    .modal-content {
+        padding: 28px 22px;
+    }
+
+    .modal-content h2 {
+        font-size: 21px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
