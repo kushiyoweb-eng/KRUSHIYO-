@@ -703,4 +703,29 @@ input {
         transition-duration: 0.01ms !important;
     }
 
+.about-section {
+  padding: 60px 20px;
+  background: #f5f9ed;
+  text-align: center;
+}
+
+.about-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.about-section h2 {
+  color: #0ec04c;
+  margin-bottom: 25px;
+}
+
+.about-section h3 {
+  color: #067e0e73;
+  margin-top: 30px;
+}
+
+.about-section p {
+  color: #050404;
+  line-height: 1.8;
+}
 }
