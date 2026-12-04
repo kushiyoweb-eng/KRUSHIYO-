@@ -6,14 +6,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
 
 :root {
-    --green: #0b652d;
+    --green: #145504;
     --dark-green: #14532d;
     --light-green: #dcfce7;
-    --accent: #94ec0f;
+    --accent: #d8d50b;
     --white: #ffffff;
-    --background: #f7faf7;
+    --background: #b3e4b3;
     --dark: #17251c;
-    --gray: #0c5bca;
+    --gray: #2632be;
     --border: #e5eee6;
     --shadow: 0 8px 30px rgba(0,0,0,0.05);
 }
@@ -117,8 +117,8 @@ input {
     background:
         radial-gradient(
             circle at 85% 20%,
-            rgba(132,204,22,0.18),
-            transparent 35%
+            rgba(10, 212, 7, 0.662),
+            transparent 40%
         ),
         linear-gradient(135deg,#f0fdf4,#ffffff,#ecfccb);
 }
@@ -235,7 +235,7 @@ input {
 }
 
 .search-box input::placeholder {
-    color: #94a3b8;
+    color: #6442de;
 }
 
 #clearSearch {
@@ -328,7 +328,7 @@ input {
 
 .lesson-card:hover {
     transform: translateY(-7px);
-    border-color: #9acda6;
+    border-color: #2ac64f;
     box-shadow: 0 15px 35px rgba(22,101,52,0.10);
 }
 
@@ -366,7 +366,7 @@ input {
     font-size: 12px;
     font-weight: 800;
     color: var(--green);
-    background: #f0fdf4;
+    background: #b5d119;
     padding: 7px 11px;
     border-radius: 8px;
 }
@@ -409,7 +409,7 @@ input {
 
 .lesson-view-btn {
     background: var(--green);
-    color: white;
+    color: rgb(207, 148, 148);
     border: none;
     padding: 9px 14px;
     border-radius: 8px;
@@ -475,7 +475,7 @@ input {
     max-width: 600px;
     max-height: 85vh;
     overflow-y: auto;
-    background: white;
+    background: rgba(46, 245, 6, 0.361);
     border-radius: 20px;
     padding: 35px;
     z-index: 1;
@@ -501,7 +501,7 @@ input {
     height: 35px;
     border: none;
     border-radius: 50%;
-    background: #f1f5f9;
+    background: #c6dcf3;
     color: var(--dark);
     font-size: 17px;
     cursor: pointer;
@@ -547,7 +547,7 @@ input {
 .modal-pdf-btn {
     display: inline-block;
     background: var(--green);
-    color: white;
+    color: rgb(238, 237, 182);
     padding: 12px 20px;
     border-radius: 9px;
     font-size: 13px;
@@ -556,7 +556,7 @@ input {
 
 .modal-pdf-btn.disabled {
     background: #e2e8f0;
-    color: #64748b;
+    color: #586c89;
     cursor: not-allowed;
 }
 
