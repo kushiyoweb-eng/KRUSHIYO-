@@ -12,7 +12,7 @@ const lessons = [
         icon: "🌱",
         description: "කෘෂිකර්මයේ අර්ථය, වැදගත්කම සහ ප්‍රධාන අංශ පිළිබඳව අධ්‍යයනය කරමු.",
         topics: ["කෘෂිකර්මයේ අර්ථ දැක්වීම", "කෘෂිකර්මයේ වැදගත්කම", "කෘෂිකර්මයේ ප්‍රධාන අංශ", "ශ්‍රී ලංකාවේ කෘෂිකර්මාන්තය"],
-        pdf: ""
+        pdf: "Grade 12 reference book (2).pdf"
     },
     {
         id: 2,
@@ -62,7 +62,7 @@ const lessons = [
         icon: "🌧",
         description: "ශාක වර්ධනයට බලපාන සාධක සහ සංවර්ධන අවධි අධ්‍යයනය කරමු.",
         topics: ["ශාක වර්ධනය", "ශාක සංවර්ධනය", "වර්ධනයට බලපාන සාධක", "වර්ධන අවධි"],
-        pdf: "c:\Users\dilank\Desktop\kushiyo\project 1\Grade 12 reference book (2).pdf"
+        pdf: ""
     },
     {
         id: 7,
