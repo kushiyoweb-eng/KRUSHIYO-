@@ -62,7 +62,7 @@ const lessons = [
         icon: "🌧",
         description: "ශාක වර්ධනයට බලපාන සාධක සහ සංවර්ධන අවධි අධ්‍යයනය කරමු.",
         topics: ["ශාක වර්ධනය", "ශාක සංවර්ධනය", "වර්ධනයට බලපාන සාධක", "වර්ධන අවධි"],
-        pdf: ""
+        pdf: "c:\Users\dilank\Desktop\kushiyo\project 1\Grade 12 reference book (2).pdf"
     },
     {
         id: 7,
